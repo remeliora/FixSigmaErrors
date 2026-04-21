@@ -1,0 +1,6 @@
+# Переименуте этот файл в config.yaml и поменяй название файла лога на нужный в поле log_file
+paths:
+  log_file: "logs/example_sigma_tool_logfile.txt"
+  exclude_lists_dir: "exclude_lists"
+  extracted_sessions_dir: "extracted_sessions"
+  broken_files_output_dir: "broken_files_output"
